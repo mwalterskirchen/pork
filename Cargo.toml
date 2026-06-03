@@ -1,0 +1,9 @@
+[package]
+name = "pork"
+version = "0.2.2"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.1", features = ["derive"] }
+nix = { version = "0.31.3", features = ["signal"] }
+listeners = "0.5.1"
